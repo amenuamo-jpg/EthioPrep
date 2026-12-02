@@ -1,0 +1,36 @@
+# EthioPrep
+
+EthioPrep is a responsive student exam-preparation prototype and developer portfolio focused on making Grade 12 practice more accessible.
+
+## Features
+
+- Responsive portfolio layout with About, Skills, and project sections
+- Interactive practice quiz with answer feedback, scoring, and restart
+- Custom responsive styles in `style.css`
+- Contact links for GitHub and Telegram
+
+## Technology stack
+
+### Core languages
+
+JavaScript, TypeScript, Python, Dart, HTML5, CSS3
+
+### Frontend & mobile
+
+React, Next.js, Flutter, Tailwind CSS, Framer Motion, Vite
+
+### Backend & databases
+
+Django, FastAPI, Node.js, Supabase, PostgreSQL, SQLite, MongoDB
+
+## Run locally
+
+Open `index.html` in a modern web browser. The page loads Bootstrap and Tailwind CSS from their CDNs, so an internet connection is needed for those styles.
+
+No build step or Node.js server is required; the quiz runs in the browser using `script.js`.
+
+## Project files
+
+- `index.html` — page structure and content
+- `style.css` — custom layout, component, and responsive styles
+- `script.js` — interactive quiz logic
